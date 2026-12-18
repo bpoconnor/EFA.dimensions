@@ -27,3 +27,4 @@ importFrom(lavaan, cfa, standardizedSolution, fitMeasures, parameterEstimates, f
 importFrom(semTools, compareFit)
 
 
+importFrom(EFAtools, efa_hull, efa_cd)
